@@ -1,0 +1,5 @@
+node_modules
+dist
+dist-previa
+.env
+.env.local

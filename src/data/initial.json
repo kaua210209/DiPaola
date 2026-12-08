@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "whatsapp": "5532999364118",
+    "heroOriginTitle": "Cinco gerações produzindo café em Minas.",
+    "heroOriginText": "Café especial 100% arábica, de agricultura familiar, na Zona da Mata Mineira.",
+    "heroMomentsTitle": "Um café para cada hora do dia.",
+    "heroMomentsText": "Premium pela manhã, Gourmet à tarde, Expresso para fechar o dia.",
+    "heroCompareTitle": "Seu café precisa de açúcar para descer?",
+    "heroCompareText": "O café especial tem cor natural, sabor equilibrado e grãos puros e selecionados.",
+    "heroBrewTitle": "Mude uma coisa por vez e prove a diferença.",
+    "heroBrewText": "Moagem, proporção ou tempo: altere só um deles e continue provando enquanto o café esfria.",
+    "catalogTitle": "Escolha o seu café",
+    "catalogText": "O pagamento e a entrega são combinados direto pelo WhatsApp.",
+    "storyTitle": "Feito na Zona da Mata Mineira para o mundo.",
+    "storyText": "São cinco gerações produzindo café. Um produto artesanal, de agricultura familiar e sem agrotóxicos.",
+    "commercialInfo": "",
+    "email": "",
+    "instagram": "cafedipaola",
+    "address": "",
+    "logoImage": "/logo.webp",
+    "storyImage": ""
+  },
+  "products": [
+    { "id": "premium", "name": "Arábica Premium Equilibrado", "main_image": "/produtos/premium.webp", "weight": "250 g", "color": "#1f6b45", "highlight_time": "08:00", "highlight_label": "Para começar o dia", "description": "Torra intermediária, para acompanhar a rotina sem complicar." },
+    { "id": "gourmet", "name": "Arábica Gourmet", "main_image": "/produtos/gourmet.webp", "weight": "250 g", "color": "#b3141c", "highlight_time": "14:00", "highlight_label": "Para a pausa da tarde", "description": "Café acima de 80 pontos, feito para uma pausa sem correria." },
+    { "id": "expresso", "name": "Expresso Italiano Intenso", "main_image": "/produtos/expresso.webp", "weight": "250 g", "color": "#a8432f", "highlight_time": "19:00", "highlight_label": "Para fechar o dia", "description": "Torra mais potente e personalidade na xícara. Moagem média." }
+  ]
+}
